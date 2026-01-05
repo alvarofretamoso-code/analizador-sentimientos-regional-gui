@@ -1,0 +1,19 @@
+# Archivos temporales de Python (se crean solos al correr el programa)
+__pycache__/
+*.pyc
+
+# Entornos virtuales (NUNCA se suben, pesan mucho y son locales)
+venv/
+.venv/
+env/
+
+# Configuración de editores (opcional, pero recomendado)
+.vscode/
+.idea/
+
+# Archivos del sistema (basura de Windows o Mac)
+Thumbs.db
+.DS_Store
+
+# Datos sensibles (si en el futuro usas claves o tokens)
+.env
